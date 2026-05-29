@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>🏆 Álbum da Copa 2026 - Figurinhas Oficiais</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+    <meta name="theme-color" content="#0B3B60">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏆 ÁLBUM DIGITAL DA COPA 2026 🏆</h1>
+            <h2>🇺🇸🇲🇽🇨🇦 United 2026 🇺🇸🇲🇽🇨🇦</h2>
+            <div class="stats">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <p id="progress-text">0/15 figurinhas coladas</p>
+            </div>
+            <div class="duplicate-counter">
+                🃏 Figurinhas Repetidas: <span id="duplicate-count">0</span>
+            </div>
+        </header>
+
+        <div class="tabs-menu">
+            <button class="tab-btn active" onclick="mudarPagina('Brasil')">🇧🇷 Brasil</button>
+            <button class="tab-btn" onclick="mudarPagina('França')">🇫🇷 França</button>
+            <button class="tab-btn" onclick="mudarPagina('Espanha')">🇪🇸 Espanha</button>
+        </div>
+
+        <div class="album-grid" id="album-grid"></div>
+
+        <div class="action-buttons">
+            <button id="install-btn" class="btn" style="display: none; background-color: #2ecc71; color: white; font-weight: bold;">📲 Instalar Aplicativo</button>
+            
+            <button id="pack-btn" class="btn btn-pack">🛍️ Abrir Pacotinho (3 Países)</button>
+            <button id="reset-btn" class="btn btn-danger">🗑️ Resetar Álbum</button>
+            <button id="add-duplicate-btn" class="btn btn-warning">🎲 + Figurinha Repetida</button>
+        </div>
+        
+        <footer>
+            <p>⚡ App Instalável | Funciona Offline | Copa do Mundo 2026</p>
+            <p>🇺🇸 Estados Unidos • 🇲🇽 México • 🇨🇦 Canadá</p>
+        </footer>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
